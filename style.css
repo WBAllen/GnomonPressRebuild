@@ -131,6 +131,10 @@ header .container {
     color: #081108;
 }
 
+#showcase .container{
+    color: #0b580e;
+}
+
 #showcase h1 {
     margin-top: 50px;
     margin-bottom: 5px;
